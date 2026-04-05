@@ -1,0 +1,14 @@
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\bin\Debug\net10.0\TerminalSuporteProativo.exe
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\bin\Debug\net10.0\TerminalSuporteProativo.deps.json
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\bin\Debug\net10.0\TerminalSuporteProativo.runtimeconfig.json
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\bin\Debug\net10.0\TerminalSuporteProativo.dll
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\bin\Debug\net10.0\TerminalSuporteProativo.pdb
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\obj\Debug\net10.0\TerminalSuporteProativo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\obj\Debug\net10.0\TerminalSuporteProativo.AssemblyInfoInputs.cache
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\obj\Debug\net10.0\TerminalSuporteProativo.AssemblyInfo.cs
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\obj\Debug\net10.0\TerminalSuporteProativo.csproj.CoreCompileInputs.cache
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\obj\Debug\net10.0\TerminalSuporteProativo.dll
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\obj\Debug\net10.0\refint\TerminalSuporteProativo.dll
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\obj\Debug\net10.0\TerminalSuporteProativo.pdb
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\obj\Debug\net10.0\TerminalSuporteProativo.genruntimeconfig.cache
+C:\Users\gusta\OneDrive\Área de Trabalho\LabDotnet\TerminalSuporteProativo\obj\Debug\net10.0\ref\TerminalSuporteProativo.dll
